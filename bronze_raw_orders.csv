@@ -1,0 +1,31 @@
+OrderID,CustomerName,City,Product,Quantity,Price,OrderDate,Status
+1000,Alice,Los Angeles,Laptop,2.0,926.67,2025-06-08,Pending
+1001,Alice,Chicago,Phone,3.0,929.15,2024-08-18,
+1002,Eva,,Tablet,1.0,426.58,2025-05-16,Cancelled
+1003,,,Keyboard,3.0,231.42,2024-12-04,Delivered
+1004,Alice,Chicago,Keyboard,-1.0,666.16,2025-03-29,Cancelled
+1005,Bob,Los Angeles,Monitor,2.0,518.42,2024-12-14,Cancelled
+1006,,,Phone,,997.53,2024-11-04,Cancelled
+1007,Alice,,Laptop,,494.87,2024-09-13,Delivered
+1008,,Phoenix,Monitor,3.0,348.17,2025-02-22,Delivered
+1009,,Los Angeles,Tablet,2.0,858.42,2025-07-25,Delivered
+1010,,Chicago,Laptop,2.0,255.65,2025-06-08,
+1011,David,Los Angeles,Keyboard,3.0,697.17,2024-09-10,
+1012,Charlie,Houston,Monitor,3.0,753.09,2024-10-27,Cancelled
+1013,David,Los Angeles,Tablet,2.0,113.7,2025-05-05,Pending
+1014,Eva,New York,Phone,2.0,332.12,2025-02-11,
+1015,Charlie,Houston,Phone,-1.0,899.76,2024-10-03,Delivered
+1016,,Houston,Laptop,,658.39,2024-11-08,Cancelled
+1017,Eva,Los Angeles,Monitor,,162.91,2025-04-23,Delivered
+1018,Eva,,Tablet,,242.5,2025-07-03,Cancelled
+1019,Bob,,Phone,,566.56,2024-09-30,Delivered
+1020,Alice,Los Angeles,Phone,1.0,414.46,2025-07-05,Cancelled
+1021,Bob,Phoenix,Laptop,2.0,210.84,2025-07-16,Cancelled
+1022,David,Phoenix,Tablet,-1.0,744.82,2025-05-10,Cancelled
+1023,Alice,New York,Phone,-1.0,530.3,2024-11-04,
+1024,Bob,Phoenix,Phone,2.0,739.81,2025-01-08,Pending
+1025,Eva,,Tablet,2.0,463.19,2024-12-07,
+1026,,,Phone,,419.06,2025-04-03,Cancelled
+1027,,,Laptop,,356.99,2025-04-15,Delivered
+1028,,,Tablet,-1.0,131.15,2025-06-12,
+1029,Eva,Phoenix,Keyboard,3.0,257.27,2025-05-26,Delivered
